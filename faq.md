@@ -23,6 +23,10 @@ In your Shopify admin, go to **Online Store > Themes**, open the **...** menu ne
 
 Yes. Apps add their own blocks to sections, such as review stars or subscription options on the product page, and some add app embeds, which you turn on in the theme editor under **App embeds**.
 
+### Which languages does Lucerna support?
+
+The storefront text is translated into English, French, German, Italian, Portuguese (Brazil) and Spanish, and the theme editor into the same languages. To sell in several languages, add them in **Settings > Languages**, and turn on the language selector in the header or footer.
+
 ### Why doesn't the country/region or language selector show?
 
 The selectors show only when you sell in more than one country or region (**Settings > Markets**) or have more than one published language (**Settings > Languages**), and when they are turned on in the header or footer settings.

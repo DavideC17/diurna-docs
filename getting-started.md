@@ -81,4 +81,4 @@ When a section crops an image, Lucerna keeps its **focal point** in view. To set
 
 ## Languages
 
-The theme's storefront text is in English. To change a text, for example the "Add to cart" label, go to **Online Store > Themes**, open the **...** menu next to Lucerna and choose **Edit default theme content**.
+The theme's storefront text is translated into English, French, German, Italian, Portuguese (Brazil) and Spanish, and the theme editor into the same languages. To sell in several languages, add them in **Settings > Languages** and turn on the language selector in the header or footer. To change a text, for example the "Add to cart" label, go to **Online Store > Themes**, open the **...** menu next to Lucerna and choose **Edit default theme content**.
