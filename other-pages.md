@@ -27,7 +27,7 @@ Add any section under the content, for example an image with text or a FAQ.
 
 ## Ready-made page templates
 
-Lucerna comes with page templates you assign to a page in your admin (**Online Store > Pages**, then **Theme template** on the page):
+Diurna comes with page templates you assign to a page in your admin (**Online Store > Pages**, then **Theme template** on the page):
 
 | Template | Sections |
 | --- | --- |

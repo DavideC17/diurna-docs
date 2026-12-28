@@ -9,10 +9,10 @@ nav_order: 2
 1. TOC
 {:toc}
 
-## Install Lucerna
+## Install Diurna
 
 1. In your Shopify admin, go to **Online Store > Themes**.
-2. Find Lucerna in the Shopify Theme Store and choose **Try theme** to preview it in your store, or **Add theme** after buying it. The theme is added to your theme library, unpublished.
+2. Find Diurna in the Shopify Theme Store and choose **Try theme** to preview it in your store, or **Add theme** after buying it. The theme is added to your theme library, unpublished.
 3. Choose **Customize** to open the theme editor. Your live store doesn't change until you choose **Publish**.
 
 {: .tip }
@@ -32,7 +32,7 @@ Most settings that accept text, images or links also accept **dynamic sources**:
 
 ### Seeing another hour in the editor
 
-Lucerna changes with the visitor's local time. To check how your store looks in the morning, at sunset or at night, drag the small sun along the line under the header (or use the arrow keys on it). Choose **Back to now** to return to the real time. Visitors can do the same unless you turn it off in the header settings.
+Diurna changes with the visitor's local time. To check how your store looks in the morning, at sunset or at night, drag the small sun along the line under the header (or use the arrow keys on it). Choose **Back to now** to return to the real time. Visitors can do the same unless you turn it off in the header settings.
 
 ## Setup checklist
 
@@ -54,7 +54,7 @@ Following this order avoids redoing work:
 
 ## Product photos
 
-Lucerna places every product photo on a backdrop lit by the hour, with a shadow under the product.
+Diurna places every product photo on a backdrop lit by the hour, with a shadow under the product.
 
 - **Transparent PNG photos** (the product cut out, with no background) look best: the product stands in the light, its shadow turns with the sun and, if you turn them on, product-shaped shadows and reflections follow it.
 - **Photos on a white background** work too: turn on **Blend product photos with backdrop** in **Theme settings > Product cards** so the white takes the color of the backdrop, and keep **Cast product-shaped shadows** off.
@@ -64,7 +64,7 @@ Use the same ratio and a similar framing for every product, so cards line up in 
 
 ## Images
 
-Lucerna loads every image at the size each screen needs, so you can upload large files. For sharp results:
+Diurna loads every image at the size each screen needs, so you can upload large files. For sharp results:
 
 | Image | Recommended size |
 | --- | --- |
@@ -77,8 +77,8 @@ Lucerna loads every image at the size each screen needs, so you can upload large
 
 ### Focal points
 
-When a section crops an image, Lucerna keeps its **focal point** in view. To set it, choose the image in the theme editor, then **Edit** and drag the focal point onto the most important part of the photo, for example the product. The focal point applies everywhere the image is used, and on phones it decides what stays in view.
+When a section crops an image, Diurna keeps its **focal point** in view. To set it, choose the image in the theme editor, then **Edit** and drag the focal point onto the most important part of the photo, for example the product. The focal point applies everywhere the image is used, and on phones it decides what stays in view.
 
 ## Languages
 
-The theme's storefront text is translated into English, French, German, Italian, Portuguese (Brazil) and Spanish, and the theme editor into the same languages. To sell in several languages, add them in **Settings > Languages** and turn on the language selector in the header or footer. To change a text, for example the "Add to cart" label, go to **Online Store > Themes**, open the **...** menu next to Lucerna and choose **Edit default theme content**.
+The theme's storefront text is translated into English, French, German, Italian, Portuguese (Brazil) and Spanish, and the theme editor into the same languages. To sell in several languages, add them in **Settings > Languages** and turn on the language selector in the header or footer. To change a text, for example the "Add to cart" label, go to **Online Store > Themes**, open the **...** menu next to Diurna and choose **Edit default theme content**.

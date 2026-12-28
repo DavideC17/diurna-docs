@@ -6,7 +6,7 @@ nav_order: 5
 # Product tags and metafields
 {: .no_toc }
 
-Lucerna reads a few simple **product tags** to show when a product is used, its place in a routine, its actives, its dose and its texture. Tags are added in your Shopify admin, on each product page, in the **Tags** field (or in bulk with the product editor or a CSV import). They need no app and no setup, and shoppers don't see the tags themselves.
+Diurna reads a few simple **product tags** to show when a product is used, its place in a routine, its actives, its dose and its texture. Tags are added in your Shopify admin, on each product page, in the **Tags** field (or in bulk with the product editor or a CSV import). They need no app and no setup, and shoppers don't see the tags themselves.
 
 1. TOC
 {:toc}
@@ -31,7 +31,7 @@ Write the prefix in lowercase, followed by a colon. Upper and lower case after t
 
 ## Metafields
 
-Lucerna uses Shopify's standard metafields, so most review and catalog apps fill them in for you.
+Diurna uses Shopify's standard metafields, so most review and catalog apps fill them in for you.
 
 | Metafield | Where to set it | What it shows |
 | --- | --- | --- |

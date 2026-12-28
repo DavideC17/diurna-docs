@@ -1,9 +1,9 @@
-title: Lucerna documentation
-description: How to set up and customize Lucerna, a Shopify theme for skincare, beauty and wellness brands.
+title: Diurna documentation
+description: How to set up and customize Diurna, a Shopify theme for skincare, beauty and wellness brands.
 lang: en
 
 url: https://davidec17.github.io
-baseurl: /lucerna-docs
+baseurl: /diurna-docs
 
 remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
@@ -21,10 +21,10 @@ back_to_top_text: Back to top
 
 aux_links:
   Contact support:
-    - https://davidec17.github.io/lucerna-docs/support/
+    - https://davidec17.github.io/diurna-docs/support/
 aux_links_new_tab: false
 
-footer_content: Lucerna is a Shopify theme for skincare, beauty and wellness brands.
+footer_content: Diurna is a Shopify theme for skincare, beauty and wellness brands.
 
 callouts:
   warning:

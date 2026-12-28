@@ -27,7 +27,7 @@ A light version of the logo, used over dark hero images and at night, is set in 
 
 ### Color schemes
 
-Every section has a **Color scheme** setting. Lucerna comes with six schemes: two light ones (white and warm white), two soft tints (sage and stone) and two dark ones. Edit a scheme once and every section that uses it changes.
+Every section has a **Color scheme** setting. Diurna comes with six schemes: two light ones (white and warm white), two soft tints (sage and stone) and two dark ones. Edit a scheme once and every section that uses it changes.
 
 | Color | Used for |
 | --- | --- |

@@ -11,19 +11,19 @@ nav_order: 13
 
 ## Setup
 
-### Can I try Lucerna before buying it?
+### Can I try Diurna before buying it?
 
-Yes. In the Shopify Theme Store, choose **Try theme**: Lucerna is added to your theme library, where you can customize it with your own products. You buy it only when you want to publish it.
+Yes. In the Shopify Theme Store, choose **Try theme**: Diurna is added to your theme library, where you can customize it with your own products. You buy it only when you want to publish it.
 
 ### How do I change a text such as "Add to cart"?
 
-In your Shopify admin, go to **Online Store > Themes**, open the **...** menu next to Lucerna and choose **Edit default theme content**. Search for the text and type your own.
+In your Shopify admin, go to **Online Store > Themes**, open the **...** menu next to Diurna and choose **Edit default theme content**. Search for the text and type your own.
 
-### Does Lucerna work with apps?
+### Does Diurna work with apps?
 
 Yes. Apps add their own blocks to sections, such as review stars or subscription options on the product page, and some add app embeds, which you turn on in the theme editor under **App embeds**.
 
-### Which languages does Lucerna support?
+### Which languages does Diurna support?
 
 The storefront text is translated into English, French, German, Italian, Portuguese (Brazil) and Spanish, and the theme editor into the same languages. To sell in several languages, add them in **Settings > Languages**, and turn on the language selector in the header or footer.
 
@@ -35,7 +35,7 @@ The selectors show only when you sell in more than one country or region (**Sett
 
 ### My store looks different from the demo. Why?
 
-Lucerna follows the visitor's local time, so the demo you saw in the evening is darker and warmer than the same store at noon. Drag the sun under the header to check every hour, or fix one light for everyone with **Theme settings > Daylight > Light**.
+Diurna follows the visitor's local time, so the demo you saw in the evening is darker and warmer than the same store at noon. Drag the sun under the header to check every hour, or fix one light for everyone with **Theme settings > Daylight > Light**.
 
 ### Can I turn the light of the hour off?
 
@@ -43,7 +43,7 @@ Yes. In **Theme settings > Daylight**, set **Light** to **Off** for neutral back
 
 ### My logo disappears at night or over the hero. What do I do?
 
-Dark logos don't show on dark backgrounds. In the header settings, add a light version of your logo in **Logo over the image**: Lucerna uses it over the transparent header and at night. Give it the same size and framing as the main logo.
+Dark logos don't show on dark backgrounds. In the header settings, add a light version of your logo in **Logo over the image**: Diurna uses it over the transparent header and at night. Give it the same size and framing as the main logo.
 
 ### My product photos have a white background. Will they look right?
 
@@ -81,7 +81,7 @@ The note lists answers that no solution uses and answer combinations with no sol
 
 ## Selling
 
-### Does Lucerna support subscriptions?
+### Does Diurna support subscriptions?
 
 Yes. With Shopify Subscriptions or another subscription app, the Buy buttons block shows one-time purchase and subscribe options with their prices, and the cart shows the plan chosen. See [Subscriptions](product-page.md#subscriptions).
 

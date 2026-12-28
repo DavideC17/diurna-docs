@@ -12,7 +12,7 @@ permalink: /support/
 
 ## Contact support
 
-Fill in the form below, or [open the support form in a new page](https://form.jotform.com/263165691755366){: target="_blank" rel="noopener" }. Write that your question is about Lucerna, and include your store URL and, if you can, a screenshot of the problem.
+Fill in the form below, or [open the support form in a new page](https://form.jotform.com/263165691755366){: target="_blank" rel="noopener" }. Write that your question is about Diurna, and include your store URL and, if you can, a screenshot of the problem.
 
 You get an automatic confirmation by email when your request is received, and a reply within **two business days**.
 
@@ -32,8 +32,8 @@ You get an automatic confirmation by email when your request is received, and a 
 Many answers are already in this guide. Before writing:
 
 1. Search this documentation, and read the [FAQ](faq.md).
-2. Check that you are using the latest version of Lucerna.
-3. If something stopped working after you installed an app or edited the code, try the same page on an unmodified copy of Lucerna, or with the app turned off. This tells us whether the problem comes from the theme.
+2. Check that you are using the latest version of Diurna.
+3. If something stopped working after you installed an app or edited the code, try the same page on an unmodified copy of Diurna, or with the app turned off. This tells us whether the problem comes from the theme.
 
 ## What to include
 
@@ -53,13 +53,13 @@ If we need to look at your theme settings, we may send you a collaborator reques
 ### What support covers
 
 - Help with the theme's features and settings, as described in this documentation.
-- Questions about setting up your store with Lucerna.
+- Questions about setting up your store with Diurna.
 - Bugs in the theme's code. Critical bugs are fixed as quickly as possible and released as a theme update.
 
 ### What support doesn't cover
 
 - Code changes and custom features, including code added in Custom Liquid.
-- Themes whose code has been edited. We can help when the problem also happens on an unmodified copy of Lucerna.
+- Themes whose code has been edited. We can help when the problem also happens on an unmodified copy of Diurna.
 - Third-party apps and their code. We help you find out whether a problem comes from the theme or from an app; the app's developer supports the app.
 - Store setup outside the theme, such as payments, shipping, taxes, domains and Shopify plans: Shopify Support helps with these.
 - Design services, content creation, product photos and copywriting.

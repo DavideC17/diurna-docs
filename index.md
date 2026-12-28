@@ -1,19 +1,19 @@
 ---
 title: Home
 nav_order: 1
-description: Set up and customize Lucerna, a Shopify theme for skincare, beauty and wellness brands.
+description: Set up and customize Diurna, a Shopify theme for skincare, beauty and wellness brands.
 permalink: /
 ---
 
-# Lucerna documentation
+# Diurna documentation
 
-Lucerna is a Shopify theme for skincare, beauty and wellness brands. Its pages take the light of the visitor's hour: product photos sit on backdrops lit like the sun at that moment, shadows turn through the day, and in the evening the store dims like a room lit by a lamp. Around the light, Lucerna gives shoppers the answers they look for before buying a formula: when to use it, in which order, how strong it is and how long it lasts.
+Diurna is a Shopify theme for skincare, beauty and wellness brands. Its pages take the light of the visitor's hour: product photos sit on backdrops lit like the sun at that moment, shadows turn through the day, and in the evening the store dims like a room lit by a lamp. Around the light, Diurna gives shoppers the answers they look for before buying a formula: when to use it, in which order, how strong it is and how long it lasts.
 
 This guide explains every setting of the theme, page by page. Everything described here is done in the theme editor, with no code.
 
 ## Where to start
 
-- New to Lucerna? Read [Getting started](getting-started.md) first: it covers installing the theme, the theme editor and the setup order that saves the most time.
+- New to Diurna? Read [Getting started](getting-started.md) first: it covers installing the theme, the theme editor and the setup order that saves the most time.
 - Want to understand the light of the hour? Read [Daylight](daylight.md).
 - Looking for a setting? Use the search at the top of the page, or open the page for the part of your store you are working on.
 - Something not working as described? Check the [FAQ](faq.md), then [contact support](support.md).
@@ -22,7 +22,7 @@ This guide explains every setting of the theme, page by page. Everything describ
 
 | Page | What it covers |
 | --- | --- |
-| [Getting started](getting-started.md) | Installing Lucerna, the theme editor, setup checklist, product photos |
+| [Getting started](getting-started.md) | Installing Diurna, the theme editor, setup checklist, product photos |
 | [Daylight](daylight.md) | The light of the hour, night mode, colors of the day, product of the hour |
 | [Theme settings](theme-settings.md) | Logo, colors, typography, layout, shapes, product cards, badges, cart, search, animations, social media |
 | [Product tags](product-tags.md) | Tags that show when to use a product, its routine step, actives, dose and texture |
@@ -37,4 +37,4 @@ This guide explains every setting of the theme, page by page. Everything describ
 | [Support](support.md) | Support policy and contact form |
 
 {: .warning }
-Duplicate your theme before you edit its code. In your Shopify admin, go to **Online Store > Themes**, open the **...** menu next to Lucerna and choose **Duplicate**. Code edits are not covered by support and are not carried over when you update the theme.
+Duplicate your theme before you edit its code. In your Shopify admin, go to **Online Store > Themes**, open the **...** menu next to Diurna and choose **Duplicate**. Code edits are not covered by support and are not carried over when you update the theme.

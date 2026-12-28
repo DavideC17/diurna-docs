@@ -37,7 +37,7 @@ The page at `/collections`, with every collection as a card. Set the **Heading**
 
 ### Predictive search
 
-While shoppers type in the search field of the header, Lucerna suggests products, collections, pages and articles, with prices if **Show product prices** is on (**Theme settings > Search**). Shoppers can move through the suggestions with the arrow keys.
+While shoppers type in the search field of the header, Diurna suggests products, collections, pages and articles, with prices if **Show product prices** is on (**Theme settings > Search**). Shoppers can move through the suggestions with the arrow keys.
 
 ### Search results page
 

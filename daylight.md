@@ -6,7 +6,7 @@ nav_order: 3
 # Daylight: the light of the hour
 {: .no_toc }
 
-Daylight is what makes Lucerna different: the store takes the light of the visitor's local time. Product photos sit on backdrops lit like the sun at that moment (cool at dawn, bright at noon, warm at sunset, a soft lamp in the evening), their shadows turn and lengthen through the day, and the page can take a light tint of the hour. At night, the store can turn dark like a room lit by a lamp.
+Daylight is what makes Diurna different: the store takes the light of the visitor's local time. Product photos sit on backdrops lit like the sun at that moment (cool at dawn, bright at noon, warm at sunset, a soft lamp in the evening), their shadows turn and lengthen through the day, and the page can take a light tint of the hour. At night, the store can turn dark like a room lit by a lamp.
 
 Everything on this page is in **Theme settings > Daylight**, **Colors of the day** and **Product of the hour**.
 
@@ -15,7 +15,7 @@ Everything on this page is in **Theme settings > Daylight**, **Colors of the day
 
 ## How the hour is chosen
 
-Lucerna reads the time on the visitor's device: a shopper in Milan at 8:00 and one in New York at 2:00 see the same store in different light. Nothing is sent to a server and nothing is stored.
+Diurna reads the time on the visitor's device: a shopper in Milan at 8:00 and one in New York at 2:00 see the same store in different light. Nothing is sent to a server and nothing is stored.
 
 The line under the header shows a small sun at the visitor's time. When **Let visitors drag the sun** is on (Header section), visitors can drag the sun along the line, or use the arrow keys, to see the store at another hour; **Back to now** brings the real time back.
 
@@ -60,7 +60,7 @@ Each moment of the day has its own colors, and the hours in between blend them. 
 
 ## Product of the hour
 
-Choose a **Morning product** and an **Evening product** once. Lucerna shows the one that fits the visitor's hour (the morning product by day, the evening product after 15:00) in:
+Choose a **Morning product** and an **Evening product** once. Diurna shows the one that fits the visitor's hour (the morning product by day, the evening product after 15:00) in:
 
 - the lit frame of the [Daylight hero](sections/media.md#daylight-hero) (when the hero has no Product at an hour blocks);
 - the [Product of the hour](sections/products.md#product-of-the-hour) section, when its own products are empty;
